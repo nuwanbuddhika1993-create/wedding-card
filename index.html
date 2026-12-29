@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>බුද්දික සහ හර්ෂණී | මංගල ආරාධනා පත්‍රය</title>
+
+  <!-- WhatsApp Share Preview Meta Tags -->
+  <meta property="og:title" content="බුද්දික සහ හර්ෂණී | සුබ මංගල ආරාධනා" />
+  <meta property="og:description" content="2027 පෙබරවාරි 18 වන දින ප.ව. 02.00 ට අනුරාධපුර හෙරිටේජ් ගෙස්ට් හවුස් හිදී පැවැත්වෙන අපගේ මංගල උත්සවයට ඔබ සැමට සෙනෙහසින් ආරාධනා!" />
+  <meta property="og:type" content="website" />
+
+  <!-- Decorative & Traditional Sinhala Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Gemunu+Libre:wght@400;500;600;700;800&family=Maname&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Yaldevi:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --maroon-dark: #2c070d;
+      --maroon: #4d0d17;
+      --maroon-light: #6e1624;
+      --gold: #d4af37;
+      --gold-light: #f3e19c;
+      --gold-dark: #9e7818;
+      --cream: #fdf7ea;
+      --cream-soft: #f6ead2;
+      --text-dark: #331418;
+      --text-muted: #6c464a;
+
+      --font-heading: 'Gemunu Libre', 'Abhaya Libre', serif;
+      --font-body: 'Abhaya Libre', 'Noto Sans Sinhala', serif;
+      --font-ui: 'Noto Sans Sinhala', sans-serif;
+    }
+
+    body[data-font="gemunu"] {
+      --font-heading: 'Gemunu Libre', 'Abhaya Libre', serif;
+      --font-body: 'Abhaya Libre', 'Noto Sans Sinhala', serif;
+    }
+    body[data-font="maname"] {
+      --font-heading: 'Maname', 'Abhaya Libre', serif;
+      --font-body: 'Abhaya Libre', 'Noto Sans Sinhala', serif;
+    }
+    body[data-font="abhaya"] {
+      --font-heading: 'Abhaya Libre', serif;
+      --font-body: 'Abhaya Libre', 'Noto Sans Sinhala', serif;
+    }
+    body[data-font="yaldevi"] {
+      --font-heading: 'Yaldevi', 'Noto Sans Sinhala', sans-serif;
+      --font-body: 'Yaldevi', 'Noto Sans Sinhala', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--maroon-dark);
+      background-image:
+        radial-gradient(circle at top center, rgba(212, 175, 55, 0.16), transparent 55%),
+        radial-gradient(circle at bottom center, rgba(212, 175, 55, 0.12), transparent 55%);
+      color: var(--text-dark);
+      min-height: 100vh;
+      line-height: 1.75;
+      font-size: 1.08rem;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: var(--font-heading);
+    }
+
+    body[data-font="maname"] h1,
+    body[data-font="maname"] h2,
+    body[data-font="maname"] h3,
+    body[data-font="maname"] .serif {
+      font-weight: 400;
+      letter-spacing: 0.4px;
+    }
+
+    input, select, textarea, button, .btn-outline, .cd-label, .event-label {
+      font-family: var(--font-ui);
+    }
+
+    /* ---------- Cover / Opening Screen ---------- */
+    #cover-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: radial-gradient(circle at center, var(--maroon-light) 0%, var(--maroon-dark) 85%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      color: var(--cream);
+      transition: opacity 0.7s ease, visibility 0.7s ease;
+    }
+
+    #cover-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .cover-box {
+      max-width: 440px;
+      width: 100%;
+      border: 2px solid var(--gold);
+      padding: 36px 24px;
+      border-radius: 16px;
+      background: rgba(44, 7, 13, 0.85);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), inset 0 0 25px rgba(212, 175, 55, 0.18);
+      position: relative;
+    }
+
+    .cover-box::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 10px;
+      pointer-events: none;
+    }
+
+    .cover-subtitle {
+      color: var(--gold-light);
+      font-size: 1.05rem;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .cover-names {
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin: 10px 0;
+      line-height: 1.25;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .cover-guest {
+      margin: 18px 0 24px;
+      padding: 12px 16px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 10px;
+      font-size: 1rem;
+      color: var(--cream);
+    }
+
+    .cover-guest strong {
+      font-family: var(--font-heading);
+      color: var(--gold-light);
+      display: block;
+      font-size: 1.35rem;
+      margin-top: 2px;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+      color: var(--maroon-dark);
+      font-family: var(--font-ui);
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 13px 28px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(212, 175, 55, 0.5);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--maroon);
+      border: 1.5px solid var(--gold-dark);
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 11px 22px;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--gold-light);
+    }
+
+    /* ---------- Floating Music Toggle Button ---------- */
+    #music-toggle {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 900;
+      display: none;
+      align-items: center;
+      gap: 7px;
+      background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold);
+      padding: 10px 16px;
+      border-radius: 50px;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+      transition: transform 0.2s ease;
+    }
+
+    #music-toggle.visible {
+      display: inline-flex;
+    }
+
+    #music-toggle.playing {
+      animation: pulse-gold 2s infinite;
+    }
+
+    @keyframes pulse-gold {
+      0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.55); }
+      70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+    }
+
+    /* ---------- Main Container ---------- */
+    .wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 14px 72px;
+    }
+
+    .card {
+      background: var(--cream);
+      border-radius: 18px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Top Hero Section */
+    .hero {
+      background: linear-gradient(180deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+      color: var(--cream);
+      text-align: center;
+      padding: 42px 24px 38px;
+      border-bottom: 3px solid var(--gold);
+      position: relative;
+    }
+
+    .ornament-svg {
+      width: 140px;
+      height: auto;
+      margin: 0 auto 14px;
+      display: block;
+    }
+
+    .hero-tag {
+      color: var(--gold-light);
+      font-size: 1.05rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+
+    .couple-names {
+      font-size: 2.9rem;
+      color: var(--gold);
+      line-height: 1.25;
+      margin: 8px 0;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+    }
+
+    .couple-names span.amp {
+      display: block;
+      font-size: 1.4rem;
+      color: var(--gold-light);
+      margin: 2px 0;
+    }
+
+    .hero-date {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 7px 22px;
+      border: 1px solid rgba(212, 175, 55, 0.6);
+      border-radius: 30px;
+      color: var(--gold-light);
+      font-family: var(--font-ui);
+      font-weight: 600;
+      font-size: 0.95rem;
+      background: rgba(212, 175, 55, 0.1);
+    }
+
+    /* Content Sections */
+    .section {
+      padding: 32px 24px;
+      text-align: center;
+      border-bottom: 1px dashed rgba(158, 120, 24, 0.35);
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section-title {
+      color: var(--maroon);
+      font-size: 1.75rem;
+      margin-bottom: 14px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+      margin: 6px auto 0;
+    }
+
+    /* Personalized Guest Box */
+    .guest-banner {
+      background: linear-gradient(135deg, #fffdf7, var(--cream-soft));
+      border: 1.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 15px rgba(158, 120, 24, 0.1);
+    }
+
+    .guest-greeting {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--maroon);
+      margin-bottom: 6px;
+    }
+
+    body[data-font="maname"] .guest-greeting {
+      font-weight: 400;
+    }
+
+    .seats-badge {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--maroon);
+      color: var(--gold-light);
+      padding: 5px 16px;
+      border-radius: 20px;
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .invite-text {
+      font-size: 1.12rem;
+      color: var(--text-dark);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    /* Countdown */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 440px;
+      margin: 18px auto 0;
+    }
+
+    .cd-item {
+      background: var(--maroon);
+      color: var(--cream);
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 6px;
+    }
+
+    .cd-num {
+      font-family: var(--font-ui);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1.1;
+    }
+
+    .cd-label {
+      font-size: 0.78rem;
+      margin-top: 4px;
+      color: var(--cream-soft);
+    }
+
+    /* Event Details */
+    .event-card {
+      background: #ffffff;
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      border-radius: 14px;
+      padding: 22px 18px;
+      margin-top: 14px;
+      box-shadow: 0 5px 18px rgba(77, 13, 23, 0.06);
+    }
+
+    .event-row {
+      margin: 12px 0;
+    }
+
+    .event-label {
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      display: block;
+    }
+
+    .event-val {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      color: var(--maroon);
+      font-size: 1.25rem;
+    }
+
+    body[data-font="maname"] .event-val {
+      font-weight: 400;
+    }
+
+    /* RSVP Form */
+    .rsvp-form {
+      max-width: 440px;
+      margin: 16px auto 0;
+      text-align: left;
+      font-family: var(--font-ui);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--maroon);
+      margin-bottom: 6px;
+      font-family: var(--font-ui);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #d7c090;
+      border-radius: 10px;
+      font-family: var(--font-ui);
+      font-size: 0.95rem;
+      background: #fff;
+      color: var(--text-dark);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--maroon);
+    }
+
+    .radio-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .radio-option {
+      position: relative;
+    }
+
+    .radio-option input {
+      position: absolute;
+      opacity: 0;
+    }
+
+    .radio-option label {
+      display: block;
+      text-align: center;
+      padding: 11px 10px;
+      border: 1.5px solid #d7c090;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #fff;
+      font-size: 0.88rem;
+      transition: all 0.2s;
+      margin-bottom: 0;
+    }
+
+    .radio-option input:checked + label {
+      background: var(--maroon);
+      color: var(--gold-light);
+      border-color: var(--gold);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--maroon-dark);
+      color: var(--gold-light);
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 0.95rem;
+    }
+
+    /* Admin Link Generator */
+    #admin-panel {
+      display: none;
+      max-width: 640px;
+      margin: 24px auto;
+      background: var(--cream);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+      font-family: var(--font-ui);
+    }
+
+    .generated-box {
+      margin-top: 18px;
+      padding: 14px;
+      background: #fff;
+      border: 1.5px dashed var(--gold-dark);
+      border-radius: 10px;
+      word-break: break-all;
+      font-size: 0.86rem;
+      color: var(--maroon);
+    }
+
+    .admin-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 480px) {
+      .couple-names { font-size: 2.35rem; }
+      .cover-names { font-size: 2.15rem; }
+      .section { padding: 26px 16px; }
+      .radio-group { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body data-font="gemunu">
+
+  <!-- Background Audio (Upload music.mp3 to the same GitHub folder for real Magul Bera / Tabla audio) -->
+  <audio id="bg-music" loop preload="auto">
+    <source id="music-source" src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating Music Control -->
+  <button id="music-toggle" onclick="toggleMusic()" aria-label="සංගීතය පාලනය">
+    🥁 <span id="music-label">සංගීතය ON</span>
+  </button>
+
+  <!-- ==================== 1. COVER SCREEN ==================== -->
+  <div id="cover-screen">
+    <div class="cover-box">
+      <svg class="ornament-svg" viewBox="0 0 200 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M100 10 C108 24, 120 30, 100 48 C80 30, 92 24, 100 10 Z" fill="#D4AF37"/>
+        <path d="M100 48 C118 42, 134 26, 124 18 C112 22, 104 36, 100 48 Z" fill="#F3E19C" opacity="0.85"/>
+        <path d="M100 48 C82 42, 66 26, 76 18 C88 22, 96 36, 100 48 Z" fill="#F3E19C" opacity="0.85"/>
+        <path d="M20 55 Q60 55 100 50 Q140 55 180 55" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="100" cy="54" r="4" fill="#F3E19C"/>
+      </svg>
+
+      <p class="cover-subtitle">සුබ මංගල ආරාධනා</p>
+      <h1 class="cover-names serif">බුද්දික &amp; හර්ෂණී</h1>
+
+      <div class="cover-guest">
+        ආදරණීය ආරාධනය
+        <strong id="cover-guest-name">ඔබ සැම වෙත</strong>
+      </div>
+
+      <button class="btn-gold" onclick="openInvitation()">
+        ආරාධනා පත්‍රය විවෘත කරන්න ✦
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 2. MAIN INVITATION ==================== -->
+  <div class="wrapper" id="main-invitation">
+    <div class="card">
+
+      <!-- Hero -->
+      <header class="hero">
+        <svg class="ornament-svg" viewBox="0 0 200 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M100 8 C110 24, 122 32, 100 50 C78 32, 90 24, 100 8 Z" fill="#D4AF37"/>
+          <path d="M100 50 C120 44, 138 25, 126 16 C113 21, 105 36, 100 50 Z" fill="#F3E19C" opacity="0.85"/>
+          <path d="M100 50 C80 44, 62 25, 74 16 C87 21, 95 36, 100 50 Z" fill="#F3E19C" opacity="0.85"/>
+          <path d="M15 58 Q60 58 100 52 Q140 58 185 58" stroke="#D4AF37" stroke-width="2"/>
+        </svg>
+
+        <p class="hero-tag">දෙමව්පිය ආශිර්වාදය මැද සුබ නැකතින්</p>
+        <h1 class="couple-names serif">
+          බුද්දික
+          <span class="amp">සහ</span>
+          හර්ෂණී
+        </h1>
+        <div class="hero-date">2027 පෙබරවාරි 18</div>
+      </header>
+
+      <!-- Personalized Greeting -->
+      <section class="section">
+        <div class="guest-banner">
+          <div class="guest-greeting" id="main-guest-greeting">ආදරණීය හිතවතුනි,</div>
+          <p id="main-guest-subtext" style="font-size: 1rem; color: var(--text-muted);">
+            අපගේ ජීවිතයේ සුන්දරම දිනයේ සතුට ඔබ සමඟ බෙදාගැනීමට කැමැත්තෙමු.
+          </p>
+          <div class="seats-badge" id="seats-badge" style="display: none;"></div>
+        </div>
+
+        <p class="invite-text">
+          අප දෙදෙනාගේ අතිනත ගැනීමේ <strong>පෝරුවේ චාරිත්‍රය සහ මංගල උත්සවය</strong> සඳහා ඔබ සැමට ගෞරවයෙන් හා සෙනෙහසින් ආරාධනා කර සිටිමු. ඔබගේ ආශිර්වාදය හා පැමිණීම අපට මහත් සතුටකි.
+        </p>
+      </section>
+
+      <!-- Countdown -->
+      <section class="section">
+        <h2 class="section-title serif">සුබ මොහොතට තව...</h2>
+        <div class="countdown-grid">
+          <div class="cd-item">
+            <div class="cd-num" id="cd-days">00</div>
+            <div class="cd-label">දින</div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-num" id="cd-hours">00</div>
+            <div class="cd-label">පැය</div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-num" id="cd-mins">00</div>
+            <div class="cd-label">මිනිත්තු</div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-num" id="cd-secs">00</div>
+            <div class="cd-label">තත්පර</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Details -->
+      <section class="section">
+        <h2 class="section-title serif">මංගල උත්සව විස්තර</h2>
+
+        <div class="event-card">
+          <h3 class="serif" style="color: var(--maroon); font-size: 1.4rem; margin-bottom: 12px;">
+            ✦ පෝරුවේ චාරිත්‍රය ✦
+          </h3>
+
+          <div class="event-row">
+            <span class="event-label">දිනය</span>
+            <span class="event-val" id="display-date">2027 පෙබරවාරි 18 (බ්‍රහස්පතින්දා)</span>
+          </div>
+
+          <div class="event-row">
+            <span class="event-label">සුබ මොහොත (පෝරුව)</span>
+            <span class="event-val" id="display-time">ප.ව. 02.00</span>
+          </div>
+
+          <div class="event-row">
+            <span class="event-label">ස්ථානය</span>
+            <span class="event-val" id="display-venue">අනුරාධපුර හෙරිටේජ් ගෙස්ට් හවුස්</span>
+          </div>
+
+          <div style="margin-top: 18px;">
+            <a id="map-link" href="#" target="_blank" class="btn-outline">
+              📍 Google මගින් ස්ථානය බලන්න
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- RSVP via WhatsApp -->
+      <section class="section">
+        <h2 class="section-title serif">පැමිණීම තහවුරු කරන්න (RSVP)</h2>
+        <p style="font-size: 0.98rem; color: var(--text-muted); margin-bottom: 10px;">
+          කරුණාකර ඔබගේ පැමිණීම පහතින් WhatsApp හරහා අප වෙත දන්වන්න.
+        </p>
+
+        <form class="rsvp-form" onsubmit="sendWhatsAppRSVP(event)">
+          <div class="form-group">
+            <label for="rsvp-name">ඔබගේ නම</label>
+            <input type="text" id="rsvp-name" class="form-control" required placeholder="ඔබගේ නම ඇතුළත් කරන්න" />
+          </div>
+
+          <div class="form-group">
+            <label>සහභාගී වීම</label>
+            <div class="radio-group">
+              <div class="radio-option">
+                <input type="radio" name="attending" id="att-yes" value="සතුටින් සහභාගී වෙමි" checked onchange="toggleSeatsField()" />
+                <label for="att-yes">සතුටින් සහභාගී වෙමි</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" name="attending" id="att-no" value="සහභාගී වීමට නොහැක" onchange="toggleSeatsField()" />
+                <label for="att-no">සහභාගී වීමට නොහැක</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" id="rsvp-seats-group">
+            <label for="rsvp-seats">පැමිණෙන අමුත්තන් ගණන</label>
+            <input type="number" id="rsvp-seats" class="form-control" min="1" max="15" value="2" />
+          </div>
+
+          <div class="form-group">
+            <label for="rsvp-note">සුබ පැතුමක් හෝ විශේෂ පණිවිඩයක් (අත්‍යවශ්‍ය නොවේ)</label>
+            <textarea id="rsvp-note" rows="2" class="form-control" placeholder="සුබ මංගලම්!"></textarea>
+          </div>
+
+          <div style="text-align: center; margin-top: 20px;">
+            <button type="submit" class="btn-gold" style="width: 100%;">
+              💬 WhatsApp හරහා දන්වන්න
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p class="serif" style="font-size: 1.25rem; margin-bottom: 4px;">බුද්දික &amp; හර්ෂණී</p>
+        <p style="opacity: 0.85; font-size: 0.88rem;">ඔබ සැමගේ ආශිර්වාදය අපට මහත් ශක්තියකි</p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- ==================== 3. LINK GENERATOR (?admin=1) ==================== -->
+  <div id="admin-panel">
+    <h2 class="serif" style="color: var(--maroon); margin-bottom: 8px; font-size: 1.6rem;">🔗 ආරාධනා Link සාදන්නා (Link Generator)</h2>
+    <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">
+      එක් එක් අමුත්තාගේ නම, ආසන ගණන සහ කැමති සිංහල Font විලාසිතාව තෝරා WhatsApp හරහා යවන්න.
+    </p>
+
+    <div class="form-group">
+      <label for="gen-name">අමුත්තාගේ නම (උදා: රුවනි අක්කා ඇතුලු)</label>
+      <input type="text" id="gen-name" class="form-control" placeholder="නම type කරන්න..." oninput="updateGeneratedLink()" />
+    </div>
+
+    <div class="form-group">
+      <label for="gen-to">ආමන්ත්‍රණය කරන ආකාරය</label>
+      <select id="gen-to" class="form-control" onchange="updateGeneratedLink()">
+        <option value="single">තනි කෙනෙක් / සාමාන්‍ය (වෙත)</option>
+        <option value="couple">යුවළක් සඳහා (දෙපළ වෙත)</option>
+        <option value="family">පවුලක් සඳහා (පවුලේ සැම වෙත)</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="gen-seats">වෙන් කරන ආසන ගණන</label>
+      <input type="number" id="gen-seats" class="form-control" min="1" max="20" value="2" oninput="updateGeneratedLink()" />
+    </div>
+
+    <div class="form-group">
+      <label for="gen-font">සිංහල Font විලාසිතාව</label>
+      <select id="gen-font" class="form-control" onchange="updateGeneratedLink()">
+        <option value="gemunu">1. Gemunu Libre (මංගල කාඩ් සඳහා ලස්සනම මෘදු හැඩය)</option>
+        <option value="maname">2. Maname (කලාත්මක අත්අකුරු වැනි හැඩය)</option>
+        <option value="abhaya">3. Abhaya Libre (සාම්ප්‍රදායික මුද්‍රණ හැඩය)</option>
+        <option value="yaldevi">4. Yaldevi (නවීන සිහින් හැඩය)</option>
+      </select>
+    </div>
+
+    <div class="generated-box" id="gen-result">මෙතන link එක පෙන්වනු ඇත...</div>
+
+    <div class="admin-actions">
+      <button type="button" class="btn-gold" onclick="copyGeneratedLink()">📋 Link එක Copy කරන්න</button>
+      <button type="button" class="btn-outline" onclick="sendInviteViaWhatsApp()">💬 WhatsApp හරහා යවන්න</button>
+      <a id="gen-preview-btn" href="#" target="_blank" class="btn-outline">👁️ Preview බලන්න</a>
+    </div>
+  </div>
+
+  <script>
+    const CONFIG = {
+      groomName: "බුද්දික",
+      brideName: "හර්ෂණී",
+      weddingDateISO: "2027-02-18T14:00:00+05:30",
+      displayDate: "2027 පෙබරවාරි 18 (බ්‍රහස්පතින්දා)",
+      displayTime: "ප.ව. 02.00",
+      venueName: "අනුරාධපුර හෙරිටේජ් ගෙස්ට් හවුස්",
+      googleMapsUrl: "https://www.google.com/travel/hotels/s/dNFvdRjNVMFJVDLWA",
+      whatsappNumber: "94762390075",
+      defaultFont: "gemunu"
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const isAdmin = params.get("admin") === "1";
+
+    const selectedFont = params.get("font") || CONFIG.defaultFont;
+    document.body.setAttribute("data-font", selectedFont);
+
+    document.getElementById("display-date").textContent = CONFIG.displayDate;
+    document.getElementById("display-time").textContent = CONFIG.displayTime;
+    document.getElementById("display-venue").textContent = CONFIG.venueName;
+    document.getElementById("map-link").href = CONFIG.googleMapsUrl;
+
+    if (isAdmin) {
+      document.getElementById("cover-screen").style.display = "none";
+      document.getElementById("main-invitation").style.display = "none";
+      document.getElementById("admin-panel").style.display = "block";
+      updateGeneratedLink();
+    } else {
+      const guestName = params.get("guest")?.trim();
+      const seats = params.get("seats")?.trim();
+      const toType = params.get("to")?.trim();
+
+      if (guestName) {
+        let formattedGreeting = `ආදරණීය ${guestName} වෙත,`;
+        if (toType === "couple") {
+          formattedGreeting = `ආදරණීය ${guestName} දෙපළ වෙත,`;
+        } else if (toType === "family") {
+          formattedGreeting = `ආදරණීය ${guestName} පවුලේ සැම වෙත,`;
+        }
+
+        document.getElementById("cover-guest-name").textContent = guestName;
+        document.getElementById("main-guest-greeting").textContent = formattedGreeting;
+        document.getElementById("rsvp-name").value = guestName;
+      }
+
+      if (seats && !isNaN(seats) && Number(seats) > 0) {
+        const badge = document.getElementById("seats-badge");
+        badge.textContent = `ඔබ වෙනුවෙන් ආසන ${seats} ක් වෙන් කර ඇත`;
+        badge.style.display = "inline-block";
+        document.getElementById("rsvp-seats").value = seats;
+      }
+    }
+
+    // ==================== MUSIC PLAYER (MP3 + Tabla/Bera Fallback) ====================
+    const audioEl = document.getElementById("bg-music");
+    const musicSource = document.getElementById("music-source");
+    const musicBtn = document.getElementById("music-toggle");
+    const musicLabel = document.getElementById("music-label");
+
+    let musicEnabled = false;
+    let mp3Failed = false;
+    let audioCtx = null;
+    let synthTimer = null;
+    let droneOsc = null;
+    let droneGain = null;
+    let beatStep = 0;
+
+    musicSource.addEventListener("error", () => {
+      mp3Failed = true;
+      if (musicEnabled && !synthTimer) {
+        startSynthTabla();
+      }
+    });
+
+    function updateMusicUI() {
+      if (musicEnabled) {
+        musicBtn.classList.add("playing");
+        musicLabel.textContent = "සංගීතය ON";
+      } else {
+        musicBtn.classList.remove("playing");
+        musicLabel.textContent = "සංගීතය OFF";
+      }
+    }
+
+    function playBayan(ctx, time, accent = 1) {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(118, time);
+      osc.frequency.exponentialRampToValueAtTime(62, time + 0.22);
+
+      gain.gain.setValueAtTime(0.001, time);
+      gain.gain.linearRampToValueAtTime(0.18 * accent, time + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.001, time + 0.32);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(time);
+      osc.stop(time + 0.34);
+    }
+
+    function playDayan(ctx, time, pitch = 275, accent = 1) {
+      const osc = ctx.createOscillator();
+      const overtone = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(pitch, time);
+      overtone.type = "sine";
+      overtone.frequency.setValueAtTime(pitch * 1.5, time);
+
+      gain.gain.setValueAtTime(0.001, time);
+      gain.gain.linearRampToValueAtTime(0.09 * accent, time + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.001, time + 0.14);
+
+      osc.connect(gain);
+      overtone.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc.start(time);
+      overtone.start(time);
+      osc.stop(time + 0.15);
+      overtone.stop(time + 0.15);
+    }
+
+    function startSynthTabla() {
+      if (synthTimer) return;
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) return;
+
+      if (!audioCtx) audioCtx = new AudioContext();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+
+      // Gentle Tanpura-like warm drone (Sa - Pa)
+      droneOsc = audioCtx.createOscillator();
+      const dronePa = audioCtx.createOscillator();
+      droneGain = audioCtx.createGain();
+      droneOsc.type = "sine";
+      droneOsc.frequency.value = 138.59; // C#3
+      dronePa.type = "sine";
+      dronePa.frequency.value = 207.65; // G#3
+
+      droneGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      droneGain.gain.linearRampToValueAtTime(0.025, audioCtx.currentTime + 1.2);
+
+      droneOsc.connect(droneGain);
+      dronePa.connect(droneGain);
+      droneGain.connect(audioCtx.destination);
+      droneOsc.start();
+      dronePa.start();
+
+      // 8-beat Traditional Keherwa / Wedding Tabla Groove (Dha Ge Na Ti | Na Ka Dhi Na)
+      beatStep = 0;
+      const stepMs = 310;
+      const playStep = () => {
+        if (!musicEnabled || !audioCtx) return;
+        const t = audioCtx.currentTime + 0.03;
+        const s = beatStep % 8;
+
+        if (s === 0) { playBayan(audioCtx, t, 1.0); playDayan(audioCtx, t, 277, 1.0); } // Dha
+        else if (s === 1) { playBayan(audioCtx, t, 0.75); } // Ge
+        else if (s === 2) { playDayan(audioCtx, t, 277, 0.85); } // Na
+        else if (s === 3) { playDayan(audioCtx, t, 311, 0.65); } // Ti
+        else if (s === 4) { playDayan(audioCtx, t, 277, 0.9); } // Na
+        else if (s === 5) { playDayan(audioCtx, t, 230, 0.5); } // Ka
+        else if (s === 6) { playBayan(audioCtx, t, 0.9); playDayan(audioCtx, t, 293, 0.85); } // Dhi
+        else if (s === 7) { playDayan(audioCtx, t, 277, 0.7); } // Na
+
+        beatStep++;
+      };
+
+      playStep();
+      synthTimer = setInterval(playStep, stepMs);
+    }
+
+    function stopSynthTabla() {
+      if (synthTimer) {
+        clearInterval(synthTimer);
+        synthTimer = null;
+      }
+      if (droneOsc) {
+        try { droneOsc.stop(); } catch (e) {}
+        droneOsc = null;
+      }
+      if (droneGain) {
+        droneGain.disconnect();
+        droneGain = null;
+      }
+    }
+
+    function startMusic() {
+      musicEnabled = true;
+      updateMusicUI();
+
+      if (mp3Failed) {
+        startSynthTabla();
+        return;
+      }
+
+      audioEl.volume = 0.65;
+      const playPromise = audioEl.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          mp3Failed = true;
+          if (musicEnabled) startSynthTabla();
+        });
+      }
+    }
+
+    function stopMusic() {
+      musicEnabled = false;
+      updateMusicUI();
+      audioEl.pause();
+      stopSynthTabla();
+    }
+
+    function toggleMusic() {
+      if (musicEnabled) stopMusic();
+      else startMusic();
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden && musicEnabled) {
+        audioEl.pause();
+        stopSynthTabla();
+      } else if (!document.hidden && musicEnabled) {
+        startMusic();
+      }
+    });
+
+    function openInvitation() {
+      document.getElementById("cover-screen").classList.add("hidden");
+      musicBtn.classList.add("visible");
+      startMusic();
+    }
+
+    // ==================== COUNTDOWN & RSVP ====================
+    function updateCountdown() {
+      const target = new Date(CONFIG.weddingDateISO).getTime();
+      const now = new Date().getTime();
+      const diff = target - now;
+
+      if (diff <= 0) {
+        document.getElementById("cd-days").textContent = "00";
+        document.getElementById("cd-hours").textContent = "00";
+        document.getElementById("cd-mins").textContent = "00";
+        document.getElementById("cd-secs").textContent = "00";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-mins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cd-secs").textContent = String(secs).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    function toggleSeatsField() {
+      const isAttending = document.getElementById("att-yes").checked;
+      document.getElementById("rsvp-seats-group").style.display = isAttending ? "block" : "none";
+    }
+
+    function sendWhatsAppRSVP(e) {
+      e.preventDefault();
+      const name = document.getElementById("rsvp-name").value.trim();
+      const attending = document.querySelector('input[name="attending"]:checked').value;
+      const isYes = document.getElementById("att-yes").checked;
+      const seats = document.getElementById("rsvp-seats").value;
+      const note = document.getElementById("rsvp-note").value.trim();
+
+      let message = `*මංගල ආරාධනා තහවුරු කිරීම (RSVP)*\n\n`;
+      message += `👤 *නම:* ${name}\n`;
+      message += `📌 *තත්ත්වය:* ${attending}\n`;
+      if (isYes) {
+        message += `🪑 *පැමිණෙන ගණන:* ${seats}\n`;
+      }
+      if (note) {
+        message += `💌 *පණිවිඩය:* ${note}\n`;
+      }
+      message += `\n_${CONFIG.groomName} සහ ${CONFIG.brideName} මංගල උත්සවය_`;
+
+      const url = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+
+    function updateGeneratedLink() {
+      const baseUrl = window.location.href.split("?")[0];
+      const name = document.getElementById("gen-name").value.trim();
+      const to = document.getElementById("gen-to").value;
+      const seats = document.getElementById("gen-seats").value;
+      const font = document.getElementById("gen-font").value;
+
+      const genParams = new URLSearchParams();
+      if (name) genParams.set("guest", name);
+      if (seats) genParams.set("seats", seats);
+      if (to) genParams.set("to", to);
+      if (font && font !== CONFIG.defaultFont) genParams.set("font", font);
+
+      const finalUrl = `${baseUrl}?${genParams.toString()}`;
+      document.getElementById("gen-result").textContent = finalUrl;
+      document.getElementById("gen-preview-btn").href = finalUrl;
+      return finalUrl;
+    }
+
+    function copyGeneratedLink() {
+      const link = updateGeneratedLink();
+      navigator.clipboard.writeText(link).then(() => {
+        alert("Link එක copy වුණා! දැන් ඔයාට ඒක paste කරලා යවන්න පුළුවන්.");
+      }).catch(() => {
+        prompt("මේ link එක copy කරගන්න:", link);
+      });
+    }
+
+    function sendInviteViaWhatsApp() {
+      const link = updateGeneratedLink();
+      const name = document.getElementById("gen-name").value.trim() || "හිතවතුනි";
+      const seats = document.getElementById("gen-seats").value;
+
+      const msg =
+        `ආදරණීය ${name},\n\n` +
+        `2027 පෙබරවාරි 18 වන දින ප.ව. 02.00 ට අනුරාධපුර හෙරිටේජ් ගෙස්ට් හවුස් හිදී පැවැත්වෙන *${CONFIG.groomName} සහ ${CONFIG.brideName}* අපගේ මංගල උත්සවයට ඔබ සැමට සෙනෙහසින් ආරාධනා කර සිටිමු! 💍✨\n\n` +
+        `(ඔබ වෙනුවෙන් ආසන ${seats} ක් වෙන් කර ඇත)\n\n` +
+        `ආරාධනා පත්‍රය බැලීමට සහ පැමිණීම තහවුරු කිරීමට පහත link එක click කරන්න:\n${link}`;
+
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+  </script>
+</body>
+</html>
